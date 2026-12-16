@@ -1,0 +1,13 @@
+$ python3 -ISB verify.py
+{"depth": 28, "leaves": 1972, "problem_id": "PC-90013", "strict_upper": "11.875", "terms": 1430648, "valid": true}
+53.64 seconds, 273620 KiB
+
+$ python3 -B audit.py
+binomial solves: 8568 distinct vertices: 94
+single-block rows: 469248 two-region rows: 119688
+rejected nine mutations including a leaf transplanted to the root
+
+$ python3 -ISB paths.py
+r = 6 walks = 4 variance totals: 18 36 72
+r = 3 walks = 1024 variance totals: 9/2 9/2 9
+r = 7/11 walks = 1024 variance totals: 49/242 343/7986 343/3993
